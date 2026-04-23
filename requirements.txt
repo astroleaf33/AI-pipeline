@@ -1,0 +1,9 @@
+python-docx
+PyMuPDF
+pypdf
+gTTS
+mutagen
+pyttsx3
+openai
+requests
+rich

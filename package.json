@@ -1,0 +1,10 @@
+{
+  "name": "multimodal-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local multimodal document to presentation pipeline",
+  "dependencies": {
+    "puppeteer": "^24.7.1"
+  }
+}
+
